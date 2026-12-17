@@ -18,7 +18,7 @@ public class RobotContainer {
     }
 
     private void configureBindings() {
-        controller.a().onTrue(orchestra.runPlayMusic());
+        controller.a().onTrue(orchestra.runPlayMusic().ignoringDisable(true));
     }
 
     public Command getAutonomousCommand() {
